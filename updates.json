@@ -1,0 +1,11 @@
+{
+  "version_code": 263,
+  "version_name": "4.1.105",
+  "changelog": "切换 GitHub 公开仓库在线更新（直连 + gh-proxy.com / gh-proxy.org 国内加速，失败自动回退自建服务）；帖子 404 提示优化、已回复补标扩展至 20 页并错峰、自动签到日志与弹窗文案统一；合并重复 CSS 精简包体积。",
+  "sha256": "30e167724295d66c18e28710bf4e599f7040d877356da0c471069f6667acaf43",
+  "size": 214012,
+  "apk": "community-assistant-v4.1.105.apk",
+  "tag": "v4.1.105",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.105/community-assistant-v4.1.105.apk",
+  "force": false
+}
