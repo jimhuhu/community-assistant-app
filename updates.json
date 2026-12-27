@@ -1,11 +1,11 @@
 {
-  "version_code": 264,
-  "version_name": "4.1.106",
-  "changelog": "GitHub 公开仓库成为唯一更新源，不再回退自建服务；移除 AndroidKeyStore 设备密钥对与注册/签名等 240 余行死代码，APK 不再注入 zsbj.top，体积再减约 4 KB；「我的 → 检查更新」固定显示 GitHub 加速。许可改为专有软件声明（不提供源码、禁止修改与再分发）。",
-  "sha256": "e4123536aff94f92dfe729dec8f8d4b401f2c6e0834e128cb5fcc63aa60b3435",
+  "version_code": 265,
+  "version_name": "4.1.107",
+  "changelog": "移除不可用裸连直连：检查与下载均只走内置加速镜像 [gh-proxy.com, gh-proxy.org, ghproxy.net]，不再先等 8~15s 直连超时；逐跳 https、SHA-256 与固定签名证书指纹校验不变。",
+  "sha256": "d81bb2824b1e7b259d113f3ee64af110b582e3e1869dd981ea30439b7eaeaeb4",
   "size": 209916,
-  "apk": "community-assistant-v4.1.106.apk",
-  "tag": "v4.1.106",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.106/community-assistant-v4.1.106.apk",
+  "apk": "community-assistant-v4.1.107.apk",
+  "tag": "v4.1.107",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.107/community-assistant-v4.1.107.apk",
   "force": false
 }
