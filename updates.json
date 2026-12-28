@@ -1,11 +1,11 @@
 {
-  "version_code": 276,
-  "version_name": "4.1.118",
-  "changelog": "v4.1.118：帖子悬浮底栏改分段式（左回复胶囊+右赞/收藏/分享三联，举报移入帖子菜单）；v4.1.116~117：点赞状态按真实协议收紧、取消点赞 ok 成功码识别、更新弹窗去白边。",
-  "sha256": "3b9d8f4cc870c2058f8d9587626452931afcbef1c64898499fb46d9963036521",
-  "size": 272709,
-  "apk": "community-assistant-v4.1.118.apk",
-  "tag": "v4.1.118",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.118/community-assistant-v4.1.118.apk",
+  "version_code": 277,
+  "version_name": "4.1.119",
+  "changelog": "v4.1.119：移除本地屏蔽管理（入口/管理页/列表楼层通知过滤/备份 block 字段与关键代码全部删除，精简 546 行；站点版主屏蔽权限保留）。",
+  "sha256": "ec9b3459c511b58d1ff3f87f793e09d48f6a336d03dfed11cbe48db61e233fc8",
+  "size": 268613,
+  "apk": "community-assistant-v4.1.119.apk",
+  "tag": "v4.1.119",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.119/community-assistant-v4.1.119.apk",
   "force": false
 }
