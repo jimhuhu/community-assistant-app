@@ -1,11 +1,11 @@
 {
-  "version_code": 269,
-  "version_name": "4.1.111",
-  "changelog": "按源站 comiis_viewthread.js 真实两步协议补齐取消点赞：do=add 回「您已评价过本主题」时自动续调 plugin.php?id=comiis_app&comiis=re_recommend 完成撤销，悬浮底栏图标与菜单同步回未赞态，日志记「已取消点赞」。",
-  "sha256": "c5fb7a678f54f9e327f67bb0445028b7b81b792f0b545b11c6e68b4ef106bc16",
-  "size": 214012,
-  "apk": "community-assistant-v4.1.111.apk",
-  "tag": "v4.1.111",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.111/community-assistant-v4.1.111.apk",
+  "version_code": 273,
+  "version_name": "4.1.115",
+  "changelog": "v4.1.115：新启动图标（液态玻璃双气泡，自适应分层+单色主题层+五档 legacy）；UI U1-U5 液态玻璃补齐（悬浮底栏/顶栏渐隐/Sheet 悬浮/控件交互态/底栏 minimize）；IP 属地不再拿时间冒充，请求入口与脱敏加固。",
+  "sha256": "ef983de771d6ea0f43a13aaec0a82e1d88f4e2301fc34ef0a1bf415dc6dad9d0",
+  "size": 272709,
+  "apk": "community-assistant-v4.1.115.apk",
+  "tag": "v4.1.115",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.115/community-assistant-v4.1.115.apk",
   "force": false
 }
