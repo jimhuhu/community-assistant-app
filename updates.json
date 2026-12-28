@@ -1,11 +1,11 @@
 {
-  "version_code": 268,
-  "version_name": "4.1.110",
-  "changelog": "帖子点赞/收藏改为状态驱动：未选空心、已选实心并用 --blue 高亮，右上角菜单同步切「取消赞/取消收藏」；收藏可按需查 favid 走 op=delete 取消，不再只能加不能取消；打开帖子不增加额外请求。",
-  "sha256": "0a56e4f2888dfce80893df6ed13ae941eea6801859f6221c7d38607b7718b66f",
-  "size": 209916,
-  "apk": "community-assistant-v4.1.110.apk",
-  "tag": "v4.1.110",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.110/community-assistant-v4.1.110.apk",
+  "version_code": 269,
+  "version_name": "4.1.111",
+  "changelog": "按源站 comiis_viewthread.js 真实两步协议补齐取消点赞：do=add 回「您已评价过本主题」时自动续调 plugin.php?id=comiis_app&comiis=re_recommend 完成撤销，悬浮底栏图标与菜单同步回未赞态，日志记「已取消点赞」。",
+  "sha256": "c5fb7a678f54f9e327f67bb0445028b7b81b792f0b545b11c6e68b4ef106bc16",
+  "size": 214012,
+  "apk": "community-assistant-v4.1.111.apk",
+  "tag": "v4.1.111",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.111/community-assistant-v4.1.111.apk",
   "force": false
 }
