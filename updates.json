@@ -1,11 +1,11 @@
 {
-  "version_code": 265,
-  "version_name": "4.1.107",
-  "changelog": "移除不可用裸连直连：检查与下载均只走内置加速镜像 [gh-proxy.com, gh-proxy.org, ghproxy.net]，不再先等 8~15s 直连超时；逐跳 https、SHA-256 与固定签名证书指纹校验不变。",
-  "sha256": "d81bb2824b1e7b259d113f3ee64af110b582e3e1869dd981ea30439b7eaeaeb4",
+  "version_code": 266,
+  "version_name": "4.1.108",
+  "changelog": "帖子详情页显示发帖/回复人 IP 属地（时间旁 11px 微型标注，自动剥 IP: 前缀、破折号与运营商后缀）；举报终态日志区分「举报成功」与「举报已存在」；完成 zsbj.top 停服收尾与全部待办。",
+  "sha256": "ff263f072a633ac9abd97a1c809814baff9cb45f307c4e982255a8c6a2c0c4d4",
   "size": 209916,
-  "apk": "community-assistant-v4.1.107.apk",
-  "tag": "v4.1.107",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.107/community-assistant-v4.1.107.apk",
+  "apk": "community-assistant-v4.1.108.apk",
+  "tag": "v4.1.108",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.108/community-assistant-v4.1.108.apk",
   "force": false
 }
