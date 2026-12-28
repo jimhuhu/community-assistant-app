@@ -1,11 +1,11 @@
 {
-  "version_code": 267,
-  "version_name": "4.1.109",
-  "changelog": "屏蔽板块与屏蔽用户升级（按 uid / fid，支持一键屏蔽，本地过滤不增请求）；帖子详情页新增规范双胶囊悬浮底栏（回复本帖 + 赞/收藏/分享/举报）；站点「本帖最后由 … 编辑」提示降为 11px 浅色微型标注并吃掉空行。",
-  "sha256": "f86a6bd958eee627aeb1e2aa5482d8d083096e939fef15af4edcb6313bbf2665",
+  "version_code": 268,
+  "version_name": "4.1.110",
+  "changelog": "帖子点赞/收藏改为状态驱动：未选空心、已选实心并用 --blue 高亮，右上角菜单同步切「取消赞/取消收藏」；收藏可按需查 favid 走 op=delete 取消，不再只能加不能取消；打开帖子不增加额外请求。",
+  "sha256": "0a56e4f2888dfce80893df6ed13ae941eea6801859f6221c7d38607b7718b66f",
   "size": 209916,
-  "apk": "community-assistant-v4.1.109.apk",
-  "tag": "v4.1.109",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.109/community-assistant-v4.1.109.apk",
+  "apk": "community-assistant-v4.1.110.apk",
+  "tag": "v4.1.110",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.110/community-assistant-v4.1.110.apk",
   "force": false
 }
