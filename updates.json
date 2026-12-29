@@ -1,11 +1,11 @@
 {
-  "version_code": 279,
-  "version_name": "4.1.121",
-  "changelog": "v4.1.121：撤掉 .ug-body:before sticky 滚动渐隐层与四态 --edge-fade，轮播 .bnwrap 加 contain:paint/isolation:isolate，根治旧 WebView 首行横带与字形重影（v4.1.120 取消点赞已真机走通）。",
-  "sha256": "9e957259918dade1cabea6995eb8d853b69f4aaea691c1ea0b6ba85f397a9301",
-  "size": 268613,
-  "apk": "community-assistant-v4.1.121.apk",
-  "tag": "v4.1.121",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.121/community-assistant-v4.1.121.apk",
+  "version_code": 280,
+  "version_name": "4.1.122",
+  "changelog": "v4.1.122：全量体检 + 瘦身——启动图标 WebP q92→q85（15 张省 18.5KB，APK 省 16KB/6.1%，目视无色带），合并两条重复 CSS 选择器恢复 codescan A=0，修正 UpdateChecker 注释漂移；116/116 全绿。",
+  "sha256": "6ecf65b7b98b79fc8519bd72b79bc18fe8f48bfc5fd3528f1c8c26eb23b6fb80",
+  "size": 252229,
+  "apk": "community-assistant-v4.1.122.apk",
+  "tag": "v4.1.122",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.122/community-assistant-v4.1.122.apk",
   "force": false
 }
