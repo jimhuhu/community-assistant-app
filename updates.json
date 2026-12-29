@@ -1,11 +1,11 @@
 {
-  "version_code": 280,
-  "version_name": "4.1.122",
-  "changelog": "v4.1.122：全量体检 + 瘦身——启动图标 WebP q92→q85（15 张省 18.5KB，APK 省 16KB/6.1%，目视无色带），合并两条重复 CSS 选择器恢复 codescan A=0，修正 UpdateChecker 注释漂移；116/116 全绿。",
-  "sha256": "6ecf65b7b98b79fc8519bd72b79bc18fe8f48bfc5fd3528f1c8c26eb23b6fb80",
+  "version_code": 281,
+  "version_name": "4.1.123",
+  "changelog": "v4.1.123：回复模板整体优化——管理页行内直接「删除」（红色危险胶囊 41px 热区 + 二次确认），编辑/删除统一口径；插入面板显示模板总数；修复长按拖拽滚动误触与 touchcancel 卡死。",
+  "sha256": "850f8402d91f6f210bffddb2ee6452bb5b12a9dd02ffb7bf1b0da7146e189f08",
   "size": 252229,
-  "apk": "community-assistant-v4.1.122.apk",
-  "tag": "v4.1.122",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.122/community-assistant-v4.1.122.apk",
+  "apk": "community-assistant-v4.1.123.apk",
+  "tag": "v4.1.123",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.123/community-assistant-v4.1.123.apk",
   "force": false
 }
