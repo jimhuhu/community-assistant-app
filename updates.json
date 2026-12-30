@@ -1,11 +1,11 @@
 {
-  "version_code": 281,
-  "version_name": "4.1.123",
-  "changelog": "v4.1.123：回复模板整体优化——管理页行内直接「删除」（红色危险胶囊 41px 热区 + 二次确认），编辑/删除统一口径；插入面板显示模板总数；修复长按拖拽滚动误触与 touchcancel 卡死。",
-  "sha256": "850f8402d91f6f210bffddb2ee6452bb5b12a9dd02ffb7bf1b0da7146e189f08",
+  "version_code": 283,
+  "version_name": "4.1.125",
+  "changelog": "v4.1.125：P1 精修——未读水位线回落两轮确认、消息中心只压显示不推进水位线且列表失败恢复红点、tab/子页切换 bump 容器序号防跨容器慢响应覆盖、日志脱敏补齐（csrfToken/saltkey/authkey/JWT/URL 凭据等）与取消点赞 said 归一。v4.1.124：取消点赞裸 ok 回调形态识别、脱敏整类补齐、未读水位线回落、清红点时机、fillInApp 序号守卫、写操作正向证据三态分类、启动后登录补签。全量 117/117 全绿。",
+  "sha256": "a427aa45fce14cf2076fe4c52c65623311ec4f27260de502446bb393c6ded33a",
   "size": 252229,
-  "apk": "community-assistant-v4.1.123.apk",
-  "tag": "v4.1.123",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.123/community-assistant-v4.1.123.apk",
+  "apk": "community-assistant-v4.1.125.apk",
+  "tag": "v4.1.125",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.125/community-assistant-v4.1.125.apk",
   "force": false
 }
