@@ -1,11 +1,11 @@
 {
-  "version_code": 285,
-  "version_name": "4.1.127",
-  "changelog": "v4.1.127：安全审计中危四项——主界面/官方层 302 重定向请求层守卫（非精确域主框架回空白页、站外 http 交系统浏览器、15 秒节流防成环）、更新清单多镜像共识（force/changelog 需 ≥2 镜像关键字段一致，矛盾 fail-closed）、日志脱敏残余形态（无引号属性/冒号值/短 code/state/CDATA/转义引号尾段）JS 与原生同步。v4.1.126：需求进度搜索框与分段移入不滚动顶栏。全量 117/117 全绿。",
-  "sha256": "0fa92c1b31b7db53628f3d2f8bbcda122af20ff11161ccd48e7d1d9e54dbc149",
+  "version_code": 288,
+  "version_name": "4.1.130",
+  "changelog": "v4.1.130：安全审计中危三项——二进制 URL 只判 path（移除 svg 直载）、内容声明区剩余 HTML 仅首层文本化、更新清单最高 versionCode 水位只升不降（仅认 ≥2 镜像共识）。v4.1.129：正文 home.php uid 链接走原生个人主页、tel/mailto 经 openScheme 桥交系统应用（sms/geo 仍拦）。v4.1.128：转载来源卡化、独立标题链接按正文排版、空块与连续 br 收紧。全量 119/119 全绿。",
+  "sha256": "8a88a119a28388e4ddd42a35ac5bc0c51934ec3a0df896c7291918eca204c718",
   "size": 256325,
-  "apk": "community-assistant-v4.1.127.apk",
-  "tag": "v4.1.127",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.127/community-assistant-v4.1.127.apk",
+  "apk": "community-assistant-v4.1.130.apk",
+  "tag": "v4.1.130",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.130/community-assistant-v4.1.130.apk",
   "force": false
 }
