@@ -1,11 +1,11 @@
 {
-  "version_code": 291,
-  "version_name": "4.1.133",
-  "changelog": "v4.1.133：我的页恢复原样——「我的」大标题与消息中心以下条目原样展开，取消 v4.1.132 的系统设置收敛、常用分组、行首图标井与退出弱化；保留大卡片底部四格，顺序改「收藏/主题/回帖/消息」，消息带未读角标点开消息中心，四格图标改与底栏同款实心填充（fill=currentColor/evenodd）。全量 119/119 全绿，codescan A=0 D=0。",
-  "sha256": "be2c737d8692a1d5f72ac743fb2e40ec354cbd85d2815047163a96463b84a52c",
+  "version_code": 295,
+  "version_name": "4.1.137",
+  "changelog": "v4.1.137 死代码精简：删无引用 SECRET_AUTH_HDR 等、合并重复 .toast.on，codescan A/B/D/G/E 全 0。v4.1.136：下载更新弹窗统一 transparentWindow() 修圆角四角露白（新增 update_dialog_check）。v4.1.135：发帖/私信/举报/版主操作写操作三态正向证据，未确认不清草稿不误报，版主操作补 20s 超时；点赞锁与就地更新、429 全局冷却、图片上传超时/并发锁/20MB 预检。全量 122/122 全绿。",
+  "sha256": "1dc96da9e5f010fcba165ef7576392b41264fc664a3a5d7d6ba09245f3e9efc0",
   "size": 260421,
-  "apk": "community-assistant-v4.1.133.apk",
-  "tag": "v4.1.133",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.133/community-assistant-v4.1.133.apk",
+  "apk": "community-assistant-v4.1.137.apk",
+  "tag": "v4.1.137",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.137/community-assistant-v4.1.137.apk",
   "force": false
 }
