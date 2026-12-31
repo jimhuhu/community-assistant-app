@@ -1,11 +1,11 @@
 {
-  "version_code": 299,
-  "version_name": "4.1.141",
-  "changelog": "v4.1.141 安全中危 7：单镜像不下载（仅 ≥2 镜像共识才下载）、跨源下载总字节预算、下载弹窗可取消（断开连接真中断）、防中间版回滚（目标 vc 须高于当前与 seen_max_vc）。v4.1.140：club 域二进制 path 转无桥官方层打开、vc 水位抬升移到字段校验之后。v4.1.139：showExternal null 守卫、已回复分页 3 次退避与断点续扫、首帧数据段细分。全量 125/125 全绿。",
-  "sha256": "0f1c47b78b35b4b857b66a056fc4b1ac27780a5388c31d59370c674a44cf4bd7",
+  "version_code": 300,
+  "version_name": "4.1.142",
+  "changelog": "v4.1.142：外链层返回空白屏修复（tid=8152 微信外链真机）——关层 about:blank 残留历史导致返回先落空白屏；统一走 externalBack()（上一条为真实 https 才 goBack，否则直接关层），首载完成清掉紧邻空白历史，about:blank 不再冲掉顶栏域名。全量 125/125 全绿。",
+  "sha256": "6f76e003c54a4343614b1f63ad9fbde9dfe3605e9e7ba61da5830a2e0378cb72",
   "size": 264517,
-  "apk": "community-assistant-v4.1.141.apk",
-  "tag": "v4.1.141",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.141/community-assistant-v4.1.141.apk",
+  "apk": "community-assistant-v4.1.142.apk",
+  "tag": "v4.1.142",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.142/community-assistant-v4.1.142.apk",
   "force": false
 }
