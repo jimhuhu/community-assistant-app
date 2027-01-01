@@ -1,13 +1,13 @@
 {
-  "version_code": 302,
-  "version_name": "4.1.144",
-  "changelog": "v4.1.144：更新清单 RS256 签名根治（fail-closed，公钥内置 ManifestKey.java，私钥仅本机），单镜像已签名即可采信；v4.1.143：2027-01-01 安全低危 L1–L11 全修。全量 127/127 全绿。",
-  "sha256": "a4e9e99fdfb3ec8819828ff6e1e23a25025d9932ebc3dbfa0335abc92714a07e",
+  "version_code": 303,
+  "version_name": "4.1.145",
+  "changelog": "v4.1.145：修深色模式下嵌套浅底代码块白块（tid=8162 路径 /volume1/docker/syncthing 与 /volume1/同步资料 看不见）——浅底保护扩展到自身+子树+祖先，不再误提亮浅底深字。全量 128/128 全绿。",
+  "sha256": "ea3362b07acada3189ee39f790e76bf52e7803058148c33e66425377b54c6d14",
   "size": 268613,
-  "apk": "community-assistant-v4.1.144.apk",
-  "tag": "v4.1.144",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.144/community-assistant-v4.1.144.apk",
+  "apk": "community-assistant-v4.1.145.apk",
+  "tag": "v4.1.145",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.145/community-assistant-v4.1.145.apk",
   "force": false,
   "sig_alg": "RS256",
-  "sig": "OtkfHYbE7jxfxNkV5RdL0FJo041PdiZg7V2e3ZwISGXTkDEEwa6E3byhySy/QXQM6jrzuZfRz76B9OuiKC7q3Ryul/ZIrAKfIU21r7rOHtHTedoOXzHHdRa26z5w9d9gv8zWg97YARnFkrGGgueORx4p8AiQriHBY4+vJkmCAETRDtg/UKlLrxRerRxd4LX6S+64Ecdia9B+3SXCiZXc9asP8SGljY/igfMDuEPIlVrveThpuHtnKtGLChvQtVg8ZZ6bNvYKBiUqd2k9UZRIMl5w/EVQ1EsnLwiRS+oKWclcFtX4wb+mnU3XGs0FiYWIObua81kxrmGts/EHlSaZDWE57B3BZZ5YHCe+pkCJmnzPfAKXAplBpaqNT/u5ncJNDuxU8FmQNb18A8ZD6pEqyGvoKRHGtvaAp0/VQoHuJrTTVVzjfMU0i3Z/Bogs3uIjNCbkn00f5I3XpApWf/KcjHl25Jo1DCzcQ2ccSBAdfJDO9a/1arUjcCH9SoUPAyU7"
+  "sig": "uigLDDc930KLRVm78bVJx+XxmoiWq2F7Qs5Cp8u9b2rcDiedkdME4N7xz35bpA1Vn8bJSO1s2+nvDKGk0vdMZi8GEwp4xb4Sm15IPHkQ5321wywDAYkQJvIILgEO7ANUwlM7D+bfPi5jl/FuzLVrtaXsaOhu86aEPBJ6sPmqOj6z+1FfjpFILYZTdSj/9K/Z64rWQ9UQHa6vNP/mMYFWYv3AuULSxXXflNktCoAaAyzrOYlkAh6KeClph/VaHImYUlCeablRd7M3hdUoMWULE+AQviZDViKpdl+ZphyBR3dZMmu4Tmybw/yeauaSbDeTwRPcj27OH9sfresMkSR40ZS10RwIp84SOAz7Vh/qj7Nc795sGSSVY2fWm3ef3FL3S7//J+xByeOm6ZKDx6/ObRLrKUEXFAQjAYydxCbpqycvhReiNgec46P1iE4lto/xe56bjV0WBKSGBeYksiDwAyFyNi37WTAd+jQkwGsx9UJFksmdjCfofzIBtLXHi+8A"
 }
