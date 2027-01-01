@@ -1,13 +1,13 @@
 {
-  "version_code": 304,
-  "version_name": "4.1.146",
-  "changelog": "v4.1.146：深色浅底保护全局泛化——借浏览器规范化任意 CSS 颜色（148 命名色/渐变/rgba alpha），浅底判定改为按深色页面底色 alpha 合成后的可见亮度，兼容 background 简写/渐变/高 alpha/命名色 whitesmoke/废弃 table[bgcolor]；低 alpha 浅色值在深底上不再误当浅底而漏提亮。code_bg_check 扩至 14/14，全量 128/128 全绿。",
-  "sha256": "6446f4fead41a281371b7c94b772912282320678903be772a34738e089b5e63b",
+  "version_code": 305,
+  "version_name": "4.1.147",
+  "changelog": "v4.1.147：修复已赞帖按钮仍显示未赞——按源站 comiis_viewthread.js 真实协议，登录态 addkey 按钮始终在场，只认内部图标 e654 或 .comiis_recommend_color.f_a；list_on 仅代表有推荐记录。thread_action_state_check 补登录态已赞/未赞两形态 19/19，全量 128/128 全绿。",
+  "sha256": "0f63b9d2df5514d16ca74712612e8b014438305fba438d454ba2f7693160dadc",
   "size": 268613,
-  "apk": "community-assistant-v4.1.146.apk",
-  "tag": "v4.1.146",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.146/community-assistant-v4.1.146.apk",
+  "apk": "community-assistant-v4.1.147.apk",
+  "tag": "v4.1.147",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.147/community-assistant-v4.1.147.apk",
   "force": false,
   "sig_alg": "RS256",
-  "sig": "d7rSHxcoaLOZw+wIARQJId3+HxbE1So4DGawRj/XSbZAZ3h7tJM3UNVWMDxvissc+bXQw1NzeMMpOBhxhIgWDKZ2BdxsIudP5B5vL88b2znUxHSEib8BVp1Is7d0kjSsg/BtG8ZClP8t/XaocyzFmabt7jd/B6YnDwUZdP4weIMTnoKM5OEpk53fnuz2PiXaE3tjDX7KmyY6JhHiJN8lqOSKrRwt0vi6ViEthR1nu8z4WDuw3kOC7boHfj8pcqXC96NGjOqoETw8TQV9hBzrvo+TihjXYsqc7SXevDkJ7QXfeP1eMjIn6Ip5/1tx2GxrD8cDRtgL8BiUumJwm5yLTUlUyCdkl2nP9xxZKr1QYsmhX+j952My/K9cQxEwsKQVO7eePFE24AhJvgqHXz+UcnXh1CZyxY3zrWIKSZF90vw8Sa3pQYPg8j0y+1k8oVrnlk+P9ScAY7Z73VkYnx+PpF71D78BKl+wnmcew4NvfKpGSVneiK9eqP1WBmvUbNQp"
+  "sig": "d2KTlYz6OD/0z8SyJwiKwMk7920iMuPLQZEs54flQPvd7HoSmOrZx/quYyww6QzFSjEvJMe9l8GK4HhQGQcsDaeQXILERYMxp451TIhHFBfNwubWg5e53i7PFz7dKAv09yN5Wf1jL1dSlv2WF4YRn44+gOexth53TICSu0hSHNtOdSf9UDQoqN2H1znZjtBN+96V7gMXk832UNFXqQdhTBNsoB2i6GKZWfVkCFLSuf0YDuFLyGgGGl5w5D8sAxh2YXfmdOxFDcqzrj1G4T+A4gkWgaY4LhlCCeXB3HOFrRT2B7mSzEXHrnpdxcajBxqJdptbbWF9KpyPRLKemRNWJG7fL9fasKC/vsK7fdAa0kcl4vkG55mpshEy1PJS8pjyZAsIALlVsrRwteFSmHuqhOJyN1PQGIqe5EcU8Ved1GAc5l9JxV5ijNm9NorCbfIxaBXz9jM86vAEp8Zvxshd536YaEY4vzh3hc7MLQi0c2RiCZQkzHmFk4bkyCRV/K+f"
 }
