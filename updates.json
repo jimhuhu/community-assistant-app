@@ -1,13 +1,13 @@
 {
-  "version_code": 303,
-  "version_name": "4.1.145",
-  "changelog": "v4.1.145：修深色模式下嵌套浅底代码块白块（tid=8162 路径 /volume1/docker/syncthing 与 /volume1/同步资料 看不见）——浅底保护扩展到自身+子树+祖先，不再误提亮浅底深字。全量 128/128 全绿。",
-  "sha256": "ea3362b07acada3189ee39f790e76bf52e7803058148c33e66425377b54c6d14",
+  "version_code": 304,
+  "version_name": "4.1.146",
+  "changelog": "v4.1.146：深色浅底保护全局泛化——借浏览器规范化任意 CSS 颜色（148 命名色/渐变/rgba alpha），浅底判定改为按深色页面底色 alpha 合成后的可见亮度，兼容 background 简写/渐变/高 alpha/命名色 whitesmoke/废弃 table[bgcolor]；低 alpha 浅色值在深底上不再误当浅底而漏提亮。code_bg_check 扩至 14/14，全量 128/128 全绿。",
+  "sha256": "6446f4fead41a281371b7c94b772912282320678903be772a34738e089b5e63b",
   "size": 268613,
-  "apk": "community-assistant-v4.1.145.apk",
-  "tag": "v4.1.145",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.145/community-assistant-v4.1.145.apk",
+  "apk": "community-assistant-v4.1.146.apk",
+  "tag": "v4.1.146",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.146/community-assistant-v4.1.146.apk",
   "force": false,
   "sig_alg": "RS256",
-  "sig": "uigLDDc930KLRVm78bVJx+XxmoiWq2F7Qs5Cp8u9b2rcDiedkdME4N7xz35bpA1Vn8bJSO1s2+nvDKGk0vdMZi8GEwp4xb4Sm15IPHkQ5321wywDAYkQJvIILgEO7ANUwlM7D+bfPi5jl/FuzLVrtaXsaOhu86aEPBJ6sPmqOj6z+1FfjpFILYZTdSj/9K/Z64rWQ9UQHa6vNP/mMYFWYv3AuULSxXXflNktCoAaAyzrOYlkAh6KeClph/VaHImYUlCeablRd7M3hdUoMWULE+AQviZDViKpdl+ZphyBR3dZMmu4Tmybw/yeauaSbDeTwRPcj27OH9sfresMkSR40ZS10RwIp84SOAz7Vh/qj7Nc795sGSSVY2fWm3ef3FL3S7//J+xByeOm6ZKDx6/ObRLrKUEXFAQjAYydxCbpqycvhReiNgec46P1iE4lto/xe56bjV0WBKSGBeYksiDwAyFyNi37WTAd+jQkwGsx9UJFksmdjCfofzIBtLXHi+8A"
+  "sig": "d7rSHxcoaLOZw+wIARQJId3+HxbE1So4DGawRj/XSbZAZ3h7tJM3UNVWMDxvissc+bXQw1NzeMMpOBhxhIgWDKZ2BdxsIudP5B5vL88b2znUxHSEib8BVp1Is7d0kjSsg/BtG8ZClP8t/XaocyzFmabt7jd/B6YnDwUZdP4weIMTnoKM5OEpk53fnuz2PiXaE3tjDX7KmyY6JhHiJN8lqOSKrRwt0vi6ViEthR1nu8z4WDuw3kOC7boHfj8pcqXC96NGjOqoETw8TQV9hBzrvo+TihjXYsqc7SXevDkJ7QXfeP1eMjIn6Ip5/1tx2GxrD8cDRtgL8BiUumJwm5yLTUlUyCdkl2nP9xxZKr1QYsmhX+j952My/K9cQxEwsKQVO7eePFE24AhJvgqHXz+UcnXh1CZyxY3zrWIKSZF90vw8Sa3pQYPg8j0y+1k8oVrnlk+P9ScAY7Z73VkYnx+PpF71D78BKl+wnmcew4NvfKpGSVneiK9eqP1WBmvUbNQp"
 }
