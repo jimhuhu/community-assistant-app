@@ -1,13 +1,16 @@
 {
-  "version_code": 305,
-  "version_name": "4.1.147",
-  "changelog": "v4.1.147：修复已赞帖按钮仍显示未赞——按源站 comiis_viewthread.js 真实协议，登录态 addkey 按钮始终在场，只认内部图标 e654 或 .comiis_recommend_color.f_a；list_on 仅代表有推荐记录。thread_action_state_check 补登录态已赞/未赞两形态 19/19，全量 128/128 全绿。",
-  "sha256": "0f63b9d2df5514d16ca74712612e8b014438305fba438d454ba2f7693160dadc",
-  "size": 268613,
-  "apk": "community-assistant-v4.1.147.apk",
-  "tag": "v4.1.147",
-  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.147/community-assistant-v4.1.147.apk",
+  "version_code": 310,
+  "version_name": "4.1.152",
+  "changelog": "v4.1.152：我的页 v6 重排——四格去图标改数字优先（19px 大数字在上，消息未读变红、无未读短横），常用收货地址/回复模板留我的页，外观（主题+液态玻璃）/缓存/备份/运行日志开关收进「系统设置」二级页，自动签到收敛到签到页，页脚五超链（检查更新/更新日志/日志导出/隐私政策/用户协议）+版本号在下。v4.1.151：收藏计数资料页解析与滑底缓存。v4.1.150：更新日志胶囊+离线 changelog.md+隐私/协议超链。v4.1.149：我的回复分色。v4.1.148：安全低危 9 项（清单双签 v2/双公钥槽、bgcolor 规范化、低版 WebView Toast、非默认端口、颜色缓存与 O(n)、外链 Cookie、429 冷却、调试钩子随机令牌、CI 钉版）。全量 130/130 全绿。",
+  "sha256": "9516c6a81c6891d67dbf3cef00b80e56bb30e0a6dc675cd59ddd0fd859efc316",
+  "size": 375174,
+  "apk": "community-assistant-v4.1.152.apk",
+  "tag": "v4.1.152",
+  "download_url": "https://github.com/jimhuhu/community-assistant-app/releases/download/v4.1.152/community-assistant-v4.1.152.apk",
   "force": false,
   "sig_alg": "RS256",
-  "sig": "d2KTlYz6OD/0z8SyJwiKwMk7920iMuPLQZEs54flQPvd7HoSmOrZx/quYyww6QzFSjEvJMe9l8GK4HhQGQcsDaeQXILERYMxp451TIhHFBfNwubWg5e53i7PFz7dKAv09yN5Wf1jL1dSlv2WF4YRn44+gOexth53TICSu0hSHNtOdSf9UDQoqN2H1znZjtBN+96V7gMXk832UNFXqQdhTBNsoB2i6GKZWfVkCFLSuf0YDuFLyGgGGl5w5D8sAxh2YXfmdOxFDcqzrj1G4T+A4gkWgaY4LhlCCeXB3HOFrRT2B7mSzEXHrnpdxcajBxqJdptbbWF9KpyPRLKemRNWJG7fL9fasKC/vsK7fdAa0kcl4vkG55mpshEy1PJS8pjyZAsIALlVsrRwteFSmHuqhOJyN1PQGIqe5EcU8Ved1GAc5l9JxV5ijNm9NorCbfIxaBXz9jM86vAEp8Zvxshd536YaEY4vzh3hc7MLQi0c2RiCZQkzHmFk4bkyCRV/K+f"
+  "sig": "hF8HB5twWEOnHhMyfS9tNSpjlsXHG9n/7e2IVCO3hRV7RfieloP+JNh9q0zgnJY2mZjWi01lr+7ifM2joh3V7ZX9HRxGW9WhhI1hHOnEw571Fzl1My/BlPUXGb6ZvRVzyYG6SMLOHVaahDeOIJ5NoKwrwvg4hLFk3OP59f4av1MDldVH+4J28Az5Iz4tXiRzxSJlA0paPn5WfePAKxevldKpJTKtzucNmWdf+hyofxDDcfOjXk3uTneHw6IC2eTKJwxXYbqAgi/6LEqYXhEyHdJvm1i0DVHWEuFYCqu7KmchVMLvHovvsznXzSHt/9TwEUakinegA5j32Uze9lQvBOh5V5XY0Md3mA+61QXcE/j1d1L+idO3dmMSvTetLm/8vDg8lQgk6MPP9L0Pd90lijnS9Zcq+QQoTPWUZpInweVM417jCKtKstHsqJANcZG1Hr+TKssyJBl5xAksJd2AWWHrAVga56dVfLRrs/LW1QZSZuJTY1kjW9VG3BNolTNd",
+  "sig_kid": "k1",
+  "sig_exp": 1830395692,
+  "sig_v2": "jZ5Co79etGfz7n6hggkYCKG+zJyKmPI26Tdg9y/6wlFlb34CHnH3BgqNXUfB4xPI/dwmiSf1+cnnuzsI7Gn4YK2W1FZglz5ZOr+CBYfgAbrXw2u1SyY9XxNDpT0RSyc7HtheSz7es68pLKTDrpqnbAm91aAwpPUObLKWCsatjma628RhJBHcNqWkc38C5YtuVojDjZ+1T6AZCZMw/WqakHKlATs/dAsv5dxFCwxQH7XFWj2g2L/p6o8LS2BuEa7aYUCbN9HrYzj7PTtNEQljiFjXTICOzm1/QUHa3HEjThnNsgY+CG3BCQ4gprBwHQmt4jpV+UOIIM+ehOMWqB5Y3Zrq1dN1CwNKAnwwIsSXcUPHZGsZxrtHD1vZiovwva/ER1V2yWIMRTgGEGW47XSz11u7uTwtAhkyqJNA3/ChOiaz/ukfRCC+Qsk0CaPx5ot74qMBWGi/QqTIJ6Labo0qF5XQDhDbkZSkNNK7S+nK94I5UZTKan59PqiHw8guzvmZ"
 }
